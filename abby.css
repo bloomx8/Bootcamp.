@@ -1,0 +1,49 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: turquoise;
+    line-height: 1.5;
+    margin: 2rem;
+}
+
+/* Headings */
+#main-title {
+    color: pink;
+    text-align: center;
+    font-size: 0.5rem; /* uses rem */
+}
+
+.section-title {
+    color: pink;
+    font-size: 1.5rem;
+}
+
+/* Paragraphs */
+p {
+    color: black;
+    margin-bottom: 1em; /* uses em */
+    font-size: 1rem;
+}
+
+/* Movie list */
+.movie-list {
+    list-style-type: square; /* custom bullets */
+    border: 2px solid black; /* box model */
+    padding: 1em;            /* box model */
+    margin: 1em 0;           /* box model */
+    width: 60%;              /* % unit */
+}
+
+/* Hover effect */
+.movie-list li:hover {
+    background-color: rgb(141, 98, 129);
+}
+
+/* Responsive example */
+body {
+    font-size: 1rem;  /* rem */
+}
+
+#main-title {
+    font-size: 5vw;   /* vw for responsiveness */
+}

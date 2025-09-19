@@ -1,0 +1,79 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* hex color */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header & Footer */
+header, footer {
+    background-color: rgb(30, 60, 114); /* rgb color */
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+footer a {
+    color: hsl(45, 100%, 70%); /* hsl color */
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Sections as cards */
+section {
+    background: white;
+    margin: 1rem auto;
+    padding: 1rem;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Bio text & skills list */
+section p {
+    font-size: 1rem;
+    color: #333;
+}
+ul {
+    list-style: square inside;
+    color: darkblue;
+    padding-left: 1rem;
+}
+
+/* Table styles */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+}
+th, td {
+    border: 1px solid #333;
+    padding: 0.5rem;
+    text-align: center;
+}
+tr:nth-child(even) {
+    background-color: #e6f2ff;
+}
+
+/* Video responsive */
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+    body {
+        font-size: 0.9rem;
+    }
+    section {
+        margin: 0.5rem;
+        padding: 0.8rem;
+    }
+}
